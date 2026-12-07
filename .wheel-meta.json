@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1118,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-157",
+  "project": "ev-charger-installation-brisbane-quotes-explained-5a5781e9a949c",
+  "parent_t1_ref": "evchargerinstallationbrisbane-010",
+  "node_role": "buffer",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "ev charger installation brisbane quotes explained",
+  "intended_url": "http://ev-charger-installation-brisbane-quotes-explained-5a5781e9a949c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "04a3623dc2810577",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/ev-charger-installation-brisbane-evchargerinstallationbrisbane-010/",
+      "anchor": "Ev Charger Installation Brisbane: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
